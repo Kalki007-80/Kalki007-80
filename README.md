@@ -1,14 +1,14 @@
 <div align="center">
 
-<a href="https://realname.github.io"><img src="banner.webp" alt="Mission Control, the 3D engineering portfolio of Mukesh S." width="100%"></a>
+<a href="https://Kalki007-80.github.io"><img src="banner.webp" alt="Mission Control, the 3D engineering portfolio of Mukesh S." width="100%"></a>
 
 # Mukesh S. 
 
 **Engineering Student · Cybersecurity · Systems Engineering · Space Technology**
 
-[![3D portfolio](https://img.shields.io/badge/OPEN_THE_3D_PORTFOLIO-6156C9?style=for-the-badge)](https://realname.github.io)
-[![CTF arena](https://img.shields.io/badge/PLAY_THE_CTF_ARENA-087D99?style=for-the-badge)](https://realname.github.io/arena.html)
-[![Repositories](https://img.shields.io/badge/REPOSITORIES-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/realname?tab=repositories)
+[![3D portfolio](https://img.shields.io/badge/OPEN_THE_3D_PORTFOLIO-6156C9?style=for-the-badge)](https://Kalki007-80.github.io)
+[![CTF arena](https://img.shields.io/badge/PLAY_THE_CTF_ARENA-087D99?style=for-the-badge)](https://Kalki007-80.github.io/arena.html)
+[![Repositories](https://img.shields.io/badge/REPOSITORIES-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Kalki007-80?tab=repositories)
 
 </div>
 
@@ -18,7 +18,7 @@ I'm pursuing a **B.E. in Information Technology at Kumaraguru College of Technol
 
 **Right now:** building TRACE, working on rocket telemetry with Team VIYUG, and practising CTFs and digital forensics.
 
-## 🔍 Main project: [TRACE](https://realname.github.io/detail.html#trace)
+## 🔍 Main project: [TRACE](https://Kalki007-80.github.io/detail.html#trace)
 
 **Traffic Reconstruction and Analysis for Cyber Evidence** · in development
 
@@ -36,10 +36,10 @@ flowchart LR
 
 | Project | What it is | Stage |
 | :--- | :--- | :--- |
-| [**CampusLoop**](https://realname.github.io/detail.html#campusloop) | Database for a campus second-hand market and lost-and-found | Planning |
-| [**NER-CONNECT**](https://realname.github.io/detail.html#ner-connect) | Supply planning and disaster alerts for Northeast India | Hackathon concept |
+| [**CampusLoop**](https://Kalki007-80.github.io/detail.html#campusloop) | Database for a campus second-hand market and lost-and-found | Planning |
+| [**NER-CONNECT**](https://Kalki007-80.github.io/detail.html#ner-connect) | Supply planning and disaster alerts for Northeast India | Hackathon concept |
 
-## 🪐 Rocketry with [Team VIYUG](https://realname.github.io/viyug.html)
+## 🪐 Rocketry with [Team VIYUG](https://Kalki007-80.github.io/viyug.html)
 
 We flew a model rocket on 22 December 2026 with an ESP32, BMP280 and ADXL345 sensors, and a LoRa radio link.
 
@@ -52,8 +52,8 @@ Most packets arrived before lift-off. Only 8 of the 41 sent after it got through
 ## 🛡️ Cybersecurity and teams
 
 - 🥈 **Runner-up, NAMMA CTF: Escape the Matrix**, with team *Kodi enga-nu theriyuma#*
-- **[Team NOVA](https://realname.github.io/nova.html), iQube:** technical projects and competitions
-- **[KCT Garage](https://realname.github.io/garage.html):** electronics, prototyping and embedded systems
+- **[Team NOVA](https://Kalki007-80.github.io/nova.html), iQube:** technical projects and competitions
+- **[KCT Garage](https://Kalki007-80.github.io/garage.html):** electronics, prototyping and embedded systems
 - **Appin Technology:** internship
 
 ## ⚙️ Toolbox
