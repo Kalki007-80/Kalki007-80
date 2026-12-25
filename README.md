@@ -39,23 +39,6 @@ flowchart LR
 | [**CampusLoop**](https://Kalki007-80.github.io/detail.html#campusloop) | Database for a campus second-hand market and lost-and-found | Planning |
 | [**NER-CONNECT**](https://Kalki007-80.github.io/detail.html#ner-connect) | Supply planning and disaster alerts for Northeast India | Hackathon concept |
 
-## 🪐 Rocketry with [Team VIYUG](https://Kalki007-80.github.io/viyug.html)
-
-We flew a model rocket on 22 December 2026 with an ESP32, BMP280 and ADXL345 sensors, and a LoRa radio link.
-
-| Highest recorded altitude | Peak logged vertical velocity | Telemetry packets received |
-| :---: | :---: | :---: |
-| **199 m** | **32.6 m/s** | **399 of 432** |
-
-Most packets arrived before lift-off. Only 8 of the 41 sent after it got through, so the radio link is what needs work next.
-
-## 🛡️ Cybersecurity and teams
-
-- 🥈 **Runner-up, NAMMA CTF: Escape the Matrix**, with team *Kodi enga-nu theriyuma#*
-- **[Team NOVA](https://Kalki007-80.github.io/nova.html), iQube:** technical projects and competitions
-- **[KCT Garage](https://Kalki007-80.github.io/garage.html):** electronics, prototyping and embedded systems
-- **Appin Technology:** internship
-
 ## ⚙️ Toolbox
 
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
